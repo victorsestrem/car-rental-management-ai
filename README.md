@@ -2,6 +2,7 @@
 
 > Management system for car rental companies with a built-in customer service inbox on the **official WhatsApp API** and an **AI agent that handles customer conversations**.
 > **Source code is private.** This repository documents the project; a live demo is available on request.
+> **Status:** in development; the live demo is online and has been presented to many prospective users.
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
 ![Next.js](https://img.shields.io/badge/Next.js-000?logo=nextdotjs)
